@@ -1,0 +1,6 @@
+playwright
+loguru
+python-dotenv
+pydantic
+pytest
+pytest-playwright

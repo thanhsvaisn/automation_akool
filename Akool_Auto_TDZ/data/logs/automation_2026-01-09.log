@@ -1,0 +1,582 @@
+2026-01-09 01:43:45 | INFO     | 🔥 Đang khởi chạy đồng loạt 4 luồng...
+2026-01-09 01:43:45 | INFO     | 🖥️ Task 1: Kích thước 960x520 tại vị trí (0, 0)
+2026-01-09 01:43:45 | INFO     | 🖥️ Task 2: Kích thước 960x520 tại vị trí (960, 0)
+2026-01-09 01:43:45 | INFO     | 🖥️ Task 3: Kích thước 960x520 tại vị trí (0, 520)
+2026-01-09 01:43:45 | INFO     | 🖥️ Task 4: Kích thước 960x520 tại vị trí (960, 520)
+2026-01-09 01:43:45 | SUCCESS  | 🌐 Browser Instance 2 đã sẵn sàng (Proxy: Không)
+2026-01-09 01:43:45 | SUCCESS  | 🌐 Browser Instance 4 đã sẵn sàng (Proxy: Không)
+2026-01-09 01:43:45 | SUCCESS  | 🌐 Browser Instance 3 đã sẵn sàng (Proxy: Không)
+2026-01-09 01:43:46 | SUCCESS  | 🌐 Browser Instance 1 đã sẵn sàng (Proxy: Không)
+2026-01-09 01:43:46 | INFO     | 🧵 [Thread 3] --- BẮT ĐẦU TEST VISATK PAGE ---
+2026-01-09 01:43:46 | INFO     | 🚀 Mở trang lấy thẻ: https://www.visatk.com/vcc/
+2026-01-09 01:43:46 | INFO     | 🚀 Đang điều hướng tới: https://www.visatk.com/vcc/
+2026-01-09 01:43:46 | INFO     | 🧵 [Thread 1] --- BẮT ĐẦU TEST VISATK PAGE ---
+2026-01-09 01:43:46 | INFO     | 🚀 Mở trang lấy thẻ: https://www.visatk.com/vcc/
+2026-01-09 01:43:46 | INFO     | 🚀 Đang điều hướng tới: https://www.visatk.com/vcc/
+2026-01-09 01:43:46 | INFO     | 🧵 [Thread 2] --- BẮT ĐẦU TEST VISATK PAGE ---
+2026-01-09 01:43:46 | INFO     | 🚀 Mở trang lấy thẻ: https://www.visatk.com/vcc/
+2026-01-09 01:43:46 | INFO     | 🚀 Đang điều hướng tới: https://www.visatk.com/vcc/
+2026-01-09 01:43:46 | INFO     | 🧵 [Thread 4] --- BẮT ĐẦU TEST VISATK PAGE ---
+2026-01-09 01:43:46 | INFO     | 🚀 Mở trang lấy thẻ: https://www.visatk.com/vcc/
+2026-01-09 01:43:46 | INFO     | 🚀 Đang điều hướng tới: https://www.visatk.com/vcc/
+2026-01-09 01:43:50 | SUCCESS  | ✅ Tải trang thành công trong 3.88s | Status: 200
+2026-01-09 01:43:50 | DEBUG    | 🔍 Đang quét phần tử: #bin (Trạng thái: visible)
+2026-01-09 01:43:50 | SUCCESS  | ✅ Tải trang thành công trong 3.91s | Status: 200
+2026-01-09 01:43:50 | DEBUG    | 🔍 Đang quét phần tử: #bin (Trạng thái: visible)
+2026-01-09 01:43:50 | DEBUG    | ✔️ Đã tìm thấy: #bin
+2026-01-09 01:43:50 | INFO     | ⌨️ Đang nhập dữ liệu vào #bin...
+2026-01-09 01:43:50 | DEBUG    | ✔️ Đã tìm thấy: #bin
+2026-01-09 01:43:50 | INFO     | ⌨️ Đang nhập dữ liệu vào #bin...
+2026-01-09 01:43:50 | SUCCESS  | ✅ Tải trang thành công trong 4.09s | Status: 200
+2026-01-09 01:43:50 | DEBUG    | 🔍 Đang quét phần tử: #bin (Trạng thái: visible)
+2026-01-09 01:43:50 | DEBUG    | ✔️ Đã tìm thấy: #bin
+2026-01-09 01:43:50 | INFO     | ⌨️ Đang nhập dữ liệu vào #bin...
+2026-01-09 01:43:50 | SUCCESS  | ✅ Tải trang thành công trong 4.21s | Status: 200
+2026-01-09 01:43:50 | DEBUG    | 🔍 Đang quét phần tử: #bin (Trạng thái: visible)
+2026-01-09 01:43:50 | DEBUG    | ✔️ Đã tìm thấy: #bin
+2026-01-09 01:43:50 | INFO     | ⌨️ Đang nhập dữ liệu vào #bin...
+2026-01-09 01:43:51 | SUCCESS  | ⌨️ Đã nhập xong: [ 41546444065 ] vào #bin
+2026-01-09 01:43:51 | DEBUG    | 🔍 Đang quét phần tử: #quantity (Trạng thái: visible)
+2026-01-09 01:43:51 | DEBUG    | ✔️ Đã tìm thấy: #quantity
+2026-01-09 01:43:51 | INFO     | ⌨️ Đang nhập dữ liệu vào #quantity...
+2026-01-09 01:43:51 | SUCCESS  | ⌨️ Đã nhập xong: [ 41546444065 ] vào #bin
+2026-01-09 01:43:51 | DEBUG    | 🔍 Đang quét phần tử: #quantity (Trạng thái: visible)
+2026-01-09 01:43:51 | DEBUG    | ✔️ Đã tìm thấy: #quantity
+2026-01-09 01:43:51 | INFO     | ⌨️ Đang nhập dữ liệu vào #quantity...
+2026-01-09 01:43:51 | SUCCESS  | ⌨️ Đã nhập xong: [ 41546444065 ] vào #bin
+2026-01-09 01:43:51 | DEBUG    | 🔍 Đang quét phần tử: #quantity (Trạng thái: visible)
+2026-01-09 01:43:51 | SUCCESS  | ⌨️ Đã nhập xong: [ 100 ] vào #quantity
+2026-01-09 01:43:51 | INFO     | 🖱️ Đang nhấn nút Submit...
+2026-01-09 01:43:51 | DEBUG    | ✔️ Đã tìm thấy: #quantity
+2026-01-09 01:43:51 | INFO     | ⌨️ Đang nhập dữ liệu vào #quantity...
+2026-01-09 01:43:51 | SUCCESS  | ⌨️ Đã nhập xong: [ 100 ] vào #quantity
+2026-01-09 01:43:51 | INFO     | 🖱️ Đang nhấn nút Submit...
+2026-01-09 01:43:51 | INFO     | ⏳ Đang đợi server trả kết quả thẻ...
+2026-01-09 01:43:51 | DEBUG    | 🔍 Đang quét phần tử: #result (Trạng thái: visible)
+2026-01-09 01:43:51 | INFO     | ⏳ Đang đợi server trả kết quả thẻ...
+2026-01-09 01:43:51 | DEBUG    | ✔️ Đã tìm thấy: #result
+2026-01-09 01:43:51 | INFO     | 📄 Đang trích xuất dữ liệu từ: #result
+2026-01-09 01:43:51 | DEBUG    | 🔍 Đang quét phần tử: #result (Trạng thái: visible)
+2026-01-09 01:43:51 | SUCCESS  | ✅ Đã lấy thành công 2899 ký tự từ #result
+2026-01-09 01:43:51 | SUCCESS  | 🎉 Đã lấy được 100 thẻ!
+2026-01-09 01:43:51 | INFO     | 🔍 Chuyển sang trang Check Card: https://mock.payate.com/
+2026-01-09 01:43:51 | INFO     | 🚀 Đang điều hướng tới: https://mock.payate.com/
+2026-01-09 01:43:51 | DEBUG    | ✔️ Đã tìm thấy: #result
+2026-01-09 01:43:51 | INFO     | 📄 Đang trích xuất dữ liệu từ: #result
+2026-01-09 01:43:51 | SUCCESS  | ✅ Đã lấy thành công 2899 ký tự từ #result
+2026-01-09 01:43:51 | SUCCESS  | 🎉 Đã lấy được 100 thẻ!
+2026-01-09 01:43:51 | INFO     | 🔍 Chuyển sang trang Check Card: https://mock.payate.com/
+2026-01-09 01:43:51 | INFO     | 🚀 Đang điều hướng tới: https://mock.payate.com/
+2026-01-09 01:43:51 | SUCCESS  | ⌨️ Đã nhập xong: [ 41546444065 ] vào #bin
+2026-01-09 01:43:51 | DEBUG    | 🔍 Đang quét phần tử: #quantity (Trạng thái: visible)
+2026-01-09 01:43:51 | DEBUG    | ✔️ Đã tìm thấy: #quantity
+2026-01-09 01:43:51 | INFO     | ⌨️ Đang nhập dữ liệu vào #quantity...
+2026-01-09 01:43:51 | SUCCESS  | ⌨️ Đã nhập xong: [ 100 ] vào #quantity
+2026-01-09 01:43:51 | INFO     | 🖱️ Đang nhấn nút Submit...
+2026-01-09 01:43:51 | INFO     | ⏳ Đang đợi server trả kết quả thẻ...
+2026-01-09 01:43:51 | DEBUG    | 🔍 Đang quét phần tử: #result (Trạng thái: visible)
+2026-01-09 01:43:51 | DEBUG    | ✔️ Đã tìm thấy: #result
+2026-01-09 01:43:51 | INFO     | 📄 Đang trích xuất dữ liệu từ: #result
+2026-01-09 01:43:51 | SUCCESS  | ✅ Đã lấy thành công 2899 ký tự từ #result
+2026-01-09 01:43:51 | SUCCESS  | 🎉 Đã lấy được 100 thẻ!
+2026-01-09 01:43:51 | INFO     | 🔍 Chuyển sang trang Check Card: https://mock.payate.com/
+2026-01-09 01:43:51 | INFO     | 🚀 Đang điều hướng tới: https://mock.payate.com/
+2026-01-09 01:43:51 | SUCCESS  | ⌨️ Đã nhập xong: [ 100 ] vào #quantity
+2026-01-09 01:43:51 | INFO     | 🖱️ Đang nhấn nút Submit...
+2026-01-09 01:43:51 | INFO     | ⏳ Đang đợi server trả kết quả thẻ...
+2026-01-09 01:43:51 | DEBUG    | 🔍 Đang quét phần tử: #result (Trạng thái: visible)
+2026-01-09 01:43:51 | DEBUG    | ✔️ Đã tìm thấy: #result
+2026-01-09 01:43:51 | INFO     | 📄 Đang trích xuất dữ liệu từ: #result
+2026-01-09 01:43:51 | SUCCESS  | ✅ Đã lấy thành công 2899 ký tự từ #result
+2026-01-09 01:43:51 | SUCCESS  | 🎉 Đã lấy được 100 thẻ!
+2026-01-09 01:43:51 | INFO     | 🔍 Chuyển sang trang Check Card: https://mock.payate.com/
+2026-01-09 01:43:51 | INFO     | 🚀 Đang điều hướng tới: https://mock.payate.com/
+2026-01-09 01:43:57 | SUCCESS  | ✅ Tải trang thành công trong 6.00s | Status: 200
+2026-01-09 01:43:57 | DEBUG    | 🔍 Đang quét phần tử: textarea[name="cc"] (Trạng thái: visible)
+2026-01-09 01:43:57 | SUCCESS  | ✅ Tải trang thành công trong 6.20s | Status: 200
+2026-01-09 01:43:57 | DEBUG    | 🔍 Đang quét phần tử: textarea[name="cc"] (Trạng thái: visible)
+2026-01-09 01:43:57 | DEBUG    | ✔️ Đã tìm thấy: textarea[name="cc"]
+2026-01-09 01:43:57 | DEBUG    | ✔️ Đã tìm thấy: textarea[name="cc"]
+2026-01-09 01:43:57 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): textarea[name="cc"]
+2026-01-09 01:43:57 | INFO     | 📋 Đang Paste dữ liệu vào textarea[name="cc"] (Độ dài: 2899 ký tự)
+2026-01-09 01:43:57 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): textarea[name="cc"]
+2026-01-09 01:43:57 | INFO     | 📋 Đang Paste dữ liệu vào textarea[name="cc"] (Độ dài: 2899 ký tự)
+2026-01-09 01:43:57 | SUCCESS  | ✅ Đã dán dữ liệu thành công vào textarea[name="cc"]
+2026-01-09 01:43:57 | SUCCESS  | ✅ Đã dán dữ liệu thành công vào textarea[name="cc"]
+2026-01-09 01:43:57 | SUCCESS  | ✅ Tải trang thành công trong 6.10s | Status: 200
+2026-01-09 01:43:57 | DEBUG    | 🔍 Đang quét phần tử: textarea[name="cc"] (Trạng thái: visible)
+2026-01-09 01:43:57 | DEBUG    | ✔️ Đã tìm thấy: textarea[name="cc"]
+2026-01-09 01:43:57 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): textarea[name="cc"]
+2026-01-09 01:43:57 | INFO     | 📋 Đang Paste dữ liệu vào textarea[name="cc"] (Độ dài: 2899 ký tự)
+2026-01-09 01:43:57 | SUCCESS  | ✅ Đã dán dữ liệu thành công vào textarea[name="cc"]
+2026-01-09 01:43:58 | DEBUG    | 🔍 Đang quét phần tử: button[name="valid"] (Trạng thái: visible)
+2026-01-09 01:43:58 | DEBUG    | 🔍 Đang quét phần tử: button[name="valid"] (Trạng thái: visible)
+2026-01-09 01:43:58 | DEBUG    | ✔️ Đã tìm thấy: button[name="valid"]
+2026-01-09 01:43:58 | DEBUG    | ✔️ Đã tìm thấy: button[name="valid"]
+2026-01-09 01:43:58 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): button[name="valid"]
+2026-01-09 01:43:58 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): button[name="valid"]
+2026-01-09 01:43:58 | DEBUG    | 🔍 Đang quét phần tử: button[name="valid"] (Trạng thái: visible)
+2026-01-09 01:43:58 | DEBUG    | ✔️ Đã tìm thấy: button[name="valid"]
+2026-01-09 01:43:58 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): button[name="valid"]
+2026-01-09 01:43:59 | INFO     | 🖱️ Đang click vào: button[name="valid"]
+2026-01-09 01:43:59 | INFO     | 🖱️ Đang click vào: button[name="valid"]
+2026-01-09 01:43:59 | SUCCESS  | ✔️ Đã click thành công: button[name="valid"]
+2026-01-09 01:43:59 | SUCCESS  | ✔️ Đã click thành công: button[name="valid"]
+2026-01-09 01:43:59 | INFO     | 🖱️ Đang click vào: button[name="valid"]
+2026-01-09 01:43:59 | SUCCESS  | ✔️ Đã click thành công: button[name="valid"]
+2026-01-09 01:43:59 | INFO     | ⚡ Đã bắt đầu tiến trình Check Card.
+2026-01-09 01:43:59 | DEBUG    | 🔍 Đang quét phần tử: .badge.live (Trạng thái: visible)
+2026-01-09 01:43:59 | INFO     | ⚡ Đã bắt đầu tiến trình Check Card.
+2026-01-09 01:43:59 | DEBUG    | 🔍 Đang quét phần tử: .badge.live (Trạng thái: visible)
+2026-01-09 01:43:59 | DEBUG    | ✔️ Đã tìm thấy: .badge.live
+2026-01-09 01:43:59 | INFO     | 📄 Đang trích xuất dữ liệu từ: .badge.live
+2026-01-09 01:43:59 | DEBUG    | ✔️ Đã tìm thấy: .badge.live
+2026-01-09 01:43:59 | INFO     | 📄 Đang trích xuất dữ liệu từ: .badge.live
+2026-01-09 01:43:59 | ERROR    | ❌ Không thể lấy dữ liệu từ .badge.live: Page.input_value: Error: Node is not an <input>, <textarea> or <select> element
+Call log:
+  - waiting for locator(".badge.live")
+
+2026-01-09 01:43:59 | DEBUG    | 🔍 Đang quét phần tử: .badge.die (Trạng thái: visible)
+2026-01-09 01:43:59 | ERROR    | ❌ Không thể lấy dữ liệu từ .badge.live: Page.input_value: Error: Node is not an <input>, <textarea> or <select> element
+Call log:
+  - waiting for locator(".badge.live")
+
+2026-01-09 01:43:59 | DEBUG    | 🔍 Đang quét phần tử: .badge.die (Trạng thái: visible)
+2026-01-09 01:43:59 | DEBUG    | ✔️ Đã tìm thấy: .badge.die
+2026-01-09 01:43:59 | INFO     | 📄 Đang trích xuất dữ liệu từ: .badge.die
+2026-01-09 01:43:59 | DEBUG    | ✔️ Đã tìm thấy: .badge.die
+2026-01-09 01:43:59 | INFO     | 📄 Đang trích xuất dữ liệu từ: .badge.die
+2026-01-09 01:43:59 | ERROR    | ❌ Không thể lấy dữ liệu từ .badge.die: Page.input_value: Error: Node is not an <input>, <textarea> or <select> element
+Call log:
+  - waiting for locator(".badge.die")
+
+2026-01-09 01:43:59 | DEBUG    | 🔍 Đang quét phần tử: .badge.unknown (Trạng thái: visible)
+2026-01-09 01:43:59 | ERROR    | ❌ Không thể lấy dữ liệu từ .badge.die: Page.input_value: Error: Node is not an <input>, <textarea> or <select> element
+Call log:
+  - waiting for locator(".badge.die")
+
+2026-01-09 01:43:59 | DEBUG    | 🔍 Đang quét phần tử: .badge.unknown (Trạng thái: visible)
+2026-01-09 01:43:59 | DEBUG    | ✔️ Đã tìm thấy: .badge.unknown
+2026-01-09 01:43:59 | INFO     | 📄 Đang trích xuất dữ liệu từ: .badge.unknown
+2026-01-09 01:43:59 | DEBUG    | ✔️ Đã tìm thấy: .badge.unknown
+2026-01-09 01:43:59 | INFO     | 📄 Đang trích xuất dữ liệu từ: .badge.unknown
+2026-01-09 01:43:59 | ERROR    | ❌ Không thể lấy dữ liệu từ .badge.unknown: Page.input_value: Error: Node is not an <input>, <textarea> or <select> element
+Call log:
+  - waiting for locator(".badge.unknown")
+
+2026-01-09 01:43:59 | ERROR    | ❌ Lỗi quy trình check thẻ: '<=' not supported between instances of 'int' and 'str'
+2026-01-09 01:43:59 | ERROR    | ❌ Không thể lấy dữ liệu từ .badge.unknown: Page.input_value: Error: Node is not an <input>, <textarea> or <select> element
+Call log:
+  - waiting for locator(".badge.unknown")
+
+2026-01-09 01:43:59 | ERROR    | ❌ Lỗi quy trình check thẻ: '<=' not supported between instances of 'int' and 'str'
+2026-01-09 01:43:59 | INFO     | ⚡ Đã bắt đầu tiến trình Check Card.
+2026-01-09 01:43:59 | DEBUG    | 🔍 Đang quét phần tử: .badge.live (Trạng thái: visible)
+2026-01-09 01:43:59 | DEBUG    | ✔️ Đã tìm thấy: .badge.live
+2026-01-09 01:43:59 | INFO     | 📄 Đang trích xuất dữ liệu từ: .badge.live
+2026-01-09 01:43:59 | ERROR    | ❌ Không thể lấy dữ liệu từ .badge.live: Page.input_value: Error: Node is not an <input>, <textarea> or <select> element
+Call log:
+  - waiting for locator(".badge.live")
+
+2026-01-09 01:43:59 | DEBUG    | 🔍 Đang quét phần tử: .badge.die (Trạng thái: visible)
+2026-01-09 01:43:59 | DEBUG    | ✔️ Đã tìm thấy: .badge.die
+2026-01-09 01:43:59 | INFO     | 📄 Đang trích xuất dữ liệu từ: .badge.die
+2026-01-09 01:43:59 | ERROR    | ❌ Không thể lấy dữ liệu từ .badge.die: Page.input_value: Error: Node is not an <input>, <textarea> or <select> element
+Call log:
+  - waiting for locator(".badge.die")
+
+2026-01-09 01:43:59 | DEBUG    | 🔍 Đang quét phần tử: .badge.unknown (Trạng thái: visible)
+2026-01-09 01:43:59 | DEBUG    | ✔️ Đã tìm thấy: .badge.unknown
+2026-01-09 01:43:59 | INFO     | 📄 Đang trích xuất dữ liệu từ: .badge.unknown
+2026-01-09 01:44:00 | ERROR    | ❌ Không thể lấy dữ liệu từ .badge.unknown: Page.input_value: Error: Node is not an <input>, <textarea> or <select> element
+Call log:
+  - waiting for locator(".badge.unknown")
+
+2026-01-09 01:44:00 | ERROR    | ❌ Lỗi quy trình check thẻ: '<=' not supported between instances of 'int' and 'str'
+2026-01-09 01:44:21 | ERROR    | ❌ Thất bại khi mở trang https://mock.payate.com/: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://mock.payate.com/", waiting until "networkidle"
+
+2026-01-09 01:44:21 | WARNING  | 📸 Đã lưu ảnh chụp lỗi: data/logs/err_nav_error_014421.png
+2026-01-09 01:44:21 | ERROR    | ❌ Lỗi quy trình check thẻ: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://mock.payate.com/", waiting until "networkidle"
+
+2026-01-09 01:44:29 | INFO     | 🏁 [Thread 2] Đóng trình duyệt sau 5s...
+2026-01-09 01:44:29 | INFO     | 🏁 [Thread 1] Đóng trình duyệt sau 5s...
+2026-01-09 01:44:30 | INFO     | 🏁 [Thread 3] Đóng trình duyệt sau 5s...
+2026-01-09 01:44:51 | INFO     | 🏁 [Thread 4] Đóng trình duyệt sau 5s...
+2026-01-09 01:50:12 | INFO     | 🔥 Đang khởi chạy đồng loạt 1 luồng...
+2026-01-09 01:50:12 | INFO     | 🖥️ Task 1: Kích thước 1920x1040 tại vị trí (0, 0)
+2026-01-09 01:50:12 | SUCCESS  | 🌐 Browser Instance 1 đã sẵn sàng (Proxy: Không)
+2026-01-09 01:50:12 | INFO     | 🧵 [Thread 1] --- BẮT ĐẦU TEST VISATK PAGE ---
+2026-01-09 01:50:12 | INFO     | 🚀 Mở trang lấy thẻ: https://www.visatk.com/vcc/
+2026-01-09 01:50:12 | INFO     | 🚀 Đang điều hướng tới: https://www.visatk.com/vcc/
+2026-01-09 01:50:17 | SUCCESS  | ✅ Tải trang thành công trong 4.44s | Status: 200
+2026-01-09 01:50:17 | DEBUG    | 🔍 Đang quét phần tử: #bin (Trạng thái: visible)
+2026-01-09 01:50:17 | DEBUG    | ✔️ Đã tìm thấy: #bin
+2026-01-09 01:50:17 | INFO     | ⌨️ Đang nhập dữ liệu vào #bin...
+2026-01-09 01:50:18 | SUCCESS  | ⌨️ Đã nhập xong: [ 41546444065 ] vào #bin
+2026-01-09 01:50:18 | DEBUG    | 🔍 Đang quét phần tử: #quantity (Trạng thái: visible)
+2026-01-09 01:50:18 | DEBUG    | ✔️ Đã tìm thấy: #quantity
+2026-01-09 01:50:18 | INFO     | ⌨️ Đang nhập dữ liệu vào #quantity...
+2026-01-09 01:50:18 | SUCCESS  | ⌨️ Đã nhập xong: [ 100 ] vào #quantity
+2026-01-09 01:50:18 | INFO     | 🖱️ Đang nhấn nút Submit...
+2026-01-09 01:50:18 | INFO     | ⏳ Đang đợi server trả kết quả thẻ...
+2026-01-09 01:50:18 | DEBUG    | 🔍 Đang quét phần tử: #result (Trạng thái: visible)
+2026-01-09 01:50:18 | DEBUG    | ✔️ Đã tìm thấy: #result
+2026-01-09 01:50:18 | INFO     | 📄 Đang trích xuất dữ liệu từ: #result
+2026-01-09 01:50:18 | SUCCESS  | ✅ Đã lấy thành công 2899 ký tự từ #result
+2026-01-09 01:50:18 | SUCCESS  | 🎉 Đã lấy được 100 thẻ!
+2026-01-09 01:50:18 | INFO     | 🔍 Chuyển sang trang Check Card: https://mock.payate.com/
+2026-01-09 01:50:18 | INFO     | 🚀 Đang điều hướng tới: https://mock.payate.com/
+2026-01-09 01:50:25 | SUCCESS  | ✅ Tải trang thành công trong 6.67s | Status: 200
+2026-01-09 01:50:25 | DEBUG    | 🔍 Đang quét phần tử: textarea[name="cc"] (Trạng thái: visible)
+2026-01-09 01:50:25 | DEBUG    | ✔️ Đã tìm thấy: textarea[name="cc"]
+2026-01-09 01:50:25 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): textarea[name="cc"]
+2026-01-09 01:50:25 | INFO     | 📋 Đang Paste dữ liệu vào textarea[name="cc"] (Độ dài: 2899 ký tự)
+2026-01-09 01:50:25 | SUCCESS  | ✅ Đã dán dữ liệu thành công vào textarea[name="cc"]
+2026-01-09 01:50:26 | DEBUG    | 🔍 Đang quét phần tử: button[name="valid"] (Trạng thái: visible)
+2026-01-09 01:50:26 | DEBUG    | ✔️ Đã tìm thấy: button[name="valid"]
+2026-01-09 01:50:26 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): button[name="valid"]
+2026-01-09 01:50:26 | INFO     | 🖱️ Đang click vào: button[name="valid"]
+2026-01-09 01:50:26 | SUCCESS  | ✔️ Đã click thành công: button[name="valid"]
+2026-01-09 01:50:27 | INFO     | ⚡ Đã bắt đầu tiến trình Check 100 thẻ...
+2026-01-09 01:52:58 | SUCCESS  | ✅ Đã hoàn tất quá trình Check!
+2026-01-09 01:52:58 | INFO     | 📥 Đang lấy danh sách thẻ Live...
+2026-01-09 01:52:58 | ERROR    | ❌ Không tìm thấy khung hiển thị thẻ Live (Check lại Selector)
+2026-01-09 01:53:28 | INFO     | 🏁 [Thread 1] Đóng trình duyệt sau 5s...
+2026-01-09 02:20:29 | INFO     | 🔥 Đang khởi chạy đồng loạt 1 luồng...
+2026-01-09 02:20:29 | INFO     | 🖥️ Task 1: Kích thước 1920x1040 tại vị trí (0, 0)
+2026-01-09 02:20:30 | SUCCESS  | 🌐 Browser Instance 1 đã sẵn sàng (Proxy: Không)
+2026-01-09 02:20:30 | INFO     | 🧵 [Thread 1] --- BẮT ĐẦU TEST VISATK PAGE ---
+2026-01-09 02:20:30 | INFO     | 🚀 Mở trang lấy thẻ: https://www.visatk.com/vcc/
+2026-01-09 02:20:30 | INFO     | 🚀 Đang điều hướng tới: https://www.visatk.com/vcc/
+2026-01-09 02:20:34 | SUCCESS  | ✅ Tải trang thành công trong 4.21s | Status: 200
+2026-01-09 02:20:34 | DEBUG    | 🔍 Đang quét phần tử: #bin (Trạng thái: visible)
+2026-01-09 02:20:34 | DEBUG    | ✔️ Đã tìm thấy: #bin
+2026-01-09 02:20:34 | INFO     | ⌨️ Đang nhập dữ liệu vào #bin...
+2026-01-09 02:20:35 | SUCCESS  | ⌨️ Đã nhập xong: [ 41546444065 ] vào #bin
+2026-01-09 02:20:35 | DEBUG    | 🔍 Đang quét phần tử: #quantity (Trạng thái: visible)
+2026-01-09 02:20:35 | DEBUG    | ✔️ Đã tìm thấy: #quantity
+2026-01-09 02:20:35 | INFO     | ⌨️ Đang nhập dữ liệu vào #quantity...
+2026-01-09 02:20:35 | SUCCESS  | ⌨️ Đã nhập xong: [ 100 ] vào #quantity
+2026-01-09 02:20:35 | INFO     | 🖱️ Đang nhấn nút Submit...
+2026-01-09 02:20:35 | INFO     | ⏳ Đang đợi server trả kết quả thẻ...
+2026-01-09 02:20:35 | DEBUG    | 🔍 Đang quét phần tử: #result (Trạng thái: visible)
+2026-01-09 02:20:35 | DEBUG    | ✔️ Đã tìm thấy: #result
+2026-01-09 02:20:35 | INFO     | 📄 Đang trích xuất dữ liệu từ: #result
+2026-01-09 02:20:35 | SUCCESS  | ✅ Đã lấy thành công 2899 ký tự từ #result
+2026-01-09 02:20:35 | SUCCESS  | 🎉 Đã lấy được 100 thẻ!
+2026-01-09 02:20:35 | INFO     | 🔍 Chuyển sang trang Check Card: https://mock.payate.com/
+2026-01-09 02:20:35 | INFO     | 🚀 Đang điều hướng tới: https://mock.payate.com/
+2026-01-09 02:20:43 | SUCCESS  | ✅ Tải trang thành công trong 7.62s | Status: 200
+2026-01-09 02:20:43 | DEBUG    | 🔍 Đang quét phần tử: textarea[name="cc"] (Trạng thái: visible)
+2026-01-09 02:20:43 | DEBUG    | ✔️ Đã tìm thấy: textarea[name="cc"]
+2026-01-09 02:20:43 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): textarea[name="cc"]
+2026-01-09 02:20:43 | INFO     | 📋 Đang Paste dữ liệu vào textarea[name="cc"] (Độ dài: 2899 ký tự)
+2026-01-09 02:20:43 | SUCCESS  | ✅ Đã dán dữ liệu thành công vào textarea[name="cc"]
+2026-01-09 02:20:44 | DEBUG    | 🔍 Đang quét phần tử: button[name="valid"] (Trạng thái: visible)
+2026-01-09 02:20:44 | DEBUG    | ✔️ Đã tìm thấy: button[name="valid"]
+2026-01-09 02:20:44 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): button[name="valid"]
+2026-01-09 02:20:44 | INFO     | 🖱️ Đang click vào: button[name="valid"]
+2026-01-09 02:20:44 | SUCCESS  | ✔️ Đã click thành công: button[name="valid"]
+2026-01-09 02:20:45 | INFO     | ⚡ Đã bắt đầu tiến trình Check 100 thẻ...
+2026-01-09 02:23:15 | SUCCESS  | ✅ Đã hoàn tất quá trình Check!
+2026-01-09 02:23:15 | INFO     | 📥 Đang lấy danh sách thẻ Live...
+2026-01-09 02:23:15 | ERROR    | ❌ Không tìm thấy khung hiển thị thẻ Live (Check lại Selector)
+2026-01-09 02:23:45 | INFO     | 🏁 [Thread 1] Đóng trình duyệt sau 5s...
+2026-01-09 06:03:33 | INFO     | 🔥 Đang khởi chạy đồng loạt 1 luồng...
+2026-01-09 06:03:33 | INFO     | 🖥️ Task 1: Kích thước 1920x1040 tại vị trí (0, 0)
+2026-01-09 06:03:34 | SUCCESS  | 🌐 Browser Instance 1 đã sẵn sàng (Proxy: Không)
+2026-01-09 06:03:34 | INFO     | 🧵 [Thread 1] --- BẮT ĐẦU TEST VISATK PAGE ---
+2026-01-09 06:03:34 | INFO     | 🚀 Mở trang lấy thẻ: https://www.visatk.com/vcc/
+2026-01-09 06:03:34 | INFO     | 🚀 Đang điều hướng tới: https://www.visatk.com/vcc/
+2026-01-09 06:03:37 | SUCCESS  | ✅ Tải trang thành công trong 3.41s | Status: 200
+2026-01-09 06:03:37 | DEBUG    | 🔍 Đang quét phần tử: #bin (Trạng thái: visible)
+2026-01-09 06:03:37 | DEBUG    | ✔️ Đã tìm thấy: #bin
+2026-01-09 06:03:37 | INFO     | ⌨️ Đang nhập dữ liệu vào #bin...
+2026-01-09 06:03:38 | SUCCESS  | ⌨️ Đã nhập xong: [ 41546444065 ] vào #bin
+2026-01-09 06:03:38 | DEBUG    | 🔍 Đang quét phần tử: #quantity (Trạng thái: visible)
+2026-01-09 06:03:38 | DEBUG    | ✔️ Đã tìm thấy: #quantity
+2026-01-09 06:03:38 | INFO     | ⌨️ Đang nhập dữ liệu vào #quantity...
+2026-01-09 06:03:38 | SUCCESS  | ⌨️ Đã nhập xong: [ 100 ] vào #quantity
+2026-01-09 06:03:38 | INFO     | 🖱️ Đang nhấn nút Submit...
+2026-01-09 06:03:38 | INFO     | ⏳ Đang đợi server trả kết quả thẻ...
+2026-01-09 06:03:38 | DEBUG    | 🔍 Đang quét phần tử: #result (Trạng thái: visible)
+2026-01-09 06:03:38 | DEBUG    | ✔️ Đã tìm thấy: #result
+2026-01-09 06:03:38 | INFO     | 📄 Đang trích xuất dữ liệu từ: #result
+2026-01-09 06:03:38 | SUCCESS  | ✅ Đã lấy thành công 2899 ký tự từ #result
+2026-01-09 06:03:38 | SUCCESS  | 🎉 Đã lấy được 100 thẻ!
+2026-01-09 06:03:38 | INFO     | 🔍 Chuyển sang trang Check Card: https://mock.payate.com/
+2026-01-09 06:03:38 | INFO     | 🚀 Đang điều hướng tới: https://mock.payate.com/
+2026-01-09 06:03:43 | SUCCESS  | ✅ Tải trang thành công trong 5.15s | Status: 200
+2026-01-09 06:03:43 | DEBUG    | 🔍 Đang quét phần tử: textarea[name="cc"] (Trạng thái: visible)
+2026-01-09 06:03:43 | DEBUG    | ✔️ Đã tìm thấy: textarea[name="cc"]
+2026-01-09 06:03:43 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): textarea[name="cc"]
+2026-01-09 06:03:43 | INFO     | 📋 Đang Paste dữ liệu vào textarea[name="cc"] (Độ dài: 2899 ký tự)
+2026-01-09 06:03:44 | SUCCESS  | ✅ Đã dán dữ liệu thành công vào textarea[name="cc"]
+2026-01-09 06:03:45 | DEBUG    | 🔍 Đang quét phần tử: button[name="valid"] (Trạng thái: visible)
+2026-01-09 06:03:45 | DEBUG    | ✔️ Đã tìm thấy: button[name="valid"]
+2026-01-09 06:03:45 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): button[name="valid"]
+2026-01-09 06:03:45 | INFO     | 🖱️ Đang click vào: button[name="valid"]
+2026-01-09 06:03:45 | SUCCESS  | ✔️ Đã click thành công: button[name="valid"]
+2026-01-09 06:03:46 | INFO     | ⚡ Đã bắt đầu tiến trình Check 100 thẻ...
+2026-01-09 06:06:17 | SUCCESS  | ✅ Đã hoàn tất quá trình Check!
+2026-01-09 06:06:17 | INFO     | 📥 Đang lấy danh sách thẻ Live...
+2026-01-09 06:06:17 | ERROR    | ❌ Không tìm thấy khung hiển thị thẻ Live (Check lại Selector)
+2026-01-09 06:06:47 | INFO     | 🏁 [Thread 1] Đóng trình duyệt sau 5s...
+2026-01-09 06:25:16 | INFO     | 🔥 Đang khởi chạy đồng loạt 1 luồng...
+2026-01-09 06:25:16 | INFO     | 🖥️ Task 1: Kích thước 1920x1040 tại vị trí (0, 0)
+2026-01-09 06:25:16 | SUCCESS  | 🌐 Browser Instance 1 đã sẵn sàng (Proxy: Không)
+2026-01-09 06:25:16 | INFO     | 🧵 [Thread 1] --- BẮT ĐẦU TEST VISATK PAGE ---
+2026-01-09 06:25:16 | INFO     | 🚀 Mở trang lấy thẻ: https://www.visatk.com/vcc/
+2026-01-09 06:25:16 | INFO     | 🚀 Đang điều hướng tới: https://www.visatk.com/vcc/
+2026-01-09 06:25:20 | SUCCESS  | ✅ Tải trang thành công trong 3.65s | Status: 200
+2026-01-09 06:25:20 | DEBUG    | 🔍 Đang quét phần tử: #bin (Trạng thái: visible)
+2026-01-09 06:25:20 | DEBUG    | ✔️ Đã tìm thấy: #bin
+2026-01-09 06:25:20 | INFO     | ⌨️ Đang nhập dữ liệu vào #bin...
+2026-01-09 06:25:21 | SUCCESS  | ⌨️ Đã nhập xong: [ 41546444065 ] vào #bin
+2026-01-09 06:25:21 | DEBUG    | 🔍 Đang quét phần tử: #quantity (Trạng thái: visible)
+2026-01-09 06:25:21 | DEBUG    | ✔️ Đã tìm thấy: #quantity
+2026-01-09 06:25:21 | INFO     | ⌨️ Đang nhập dữ liệu vào #quantity...
+2026-01-09 06:25:21 | SUCCESS  | ⌨️ Đã nhập xong: [ 100 ] vào #quantity
+2026-01-09 06:25:21 | INFO     | 🖱️ Đang nhấn nút Submit...
+2026-01-09 06:25:21 | INFO     | ⏳ Đang đợi server trả kết quả thẻ...
+2026-01-09 06:25:21 | DEBUG    | 🔍 Đang quét phần tử: #result (Trạng thái: visible)
+2026-01-09 06:25:21 | DEBUG    | ✔️ Đã tìm thấy: #result
+2026-01-09 06:25:21 | INFO     | 📄 Đang trích xuất dữ liệu từ: #result
+2026-01-09 06:25:21 | SUCCESS  | ✅ Đã lấy thành công 2899 ký tự từ #result
+2026-01-09 06:25:21 | SUCCESS  | 🎉 Đã lấy được 100 thẻ!
+2026-01-09 06:25:21 | INFO     | 🔍 Chuyển sang trang Check Card: https://mock.payate.com/
+2026-01-09 06:25:21 | INFO     | 🚀 Đang điều hướng tới: https://mock.payate.com/
+2026-01-09 06:25:26 | SUCCESS  | ✅ Tải trang thành công trong 5.04s | Status: 200
+2026-01-09 06:25:26 | DEBUG    | 🔍 Đang quét phần tử: textarea[name="cc"] (Trạng thái: visible)
+2026-01-09 06:25:26 | DEBUG    | ✔️ Đã tìm thấy: textarea[name="cc"]
+2026-01-09 06:25:27 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): textarea[name="cc"]
+2026-01-09 06:25:27 | INFO     | 📋 Đang Paste dữ liệu vào textarea[name="cc"] (Độ dài: 2899 ký tự)
+2026-01-09 06:25:28 | SUCCESS  | ✅ Đã dán dữ liệu thành công vào textarea[name="cc"]
+2026-01-09 06:25:29 | DEBUG    | 🔍 Đang quét phần tử: button[name="valid"] (Trạng thái: visible)
+2026-01-09 06:25:29 | DEBUG    | ✔️ Đã tìm thấy: button[name="valid"]
+2026-01-09 06:25:30 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): button[name="valid"]
+2026-01-09 06:25:31 | INFO     | 🖱️ Đang click vào: button[name="valid"]
+2026-01-09 06:25:33 | SUCCESS  | ✔️ Đã click thành công: button[name="valid"]
+2026-01-09 06:25:33 | INFO     | ⚡ Đã bắt đầu tiến trình Check 100 thẻ...
+2026-01-09 06:25:35 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): .badge.die
+2026-01-09 06:26:03 | WARNING  | ⚠️ Đang chờ update số lượng... (Locator.inner_text: Target page, context or browser has been closed)
+2026-01-09 06:26:05 | WARNING  | ⚠️ Đang chờ update số lượng... (Locator.inner_text: Target page, context or browser has been closed)
+2026-01-09 06:26:07 | WARNING  | ⚠️ Đang chờ update số lượng... (Locator.inner_text: Target page, context or browser has been closed)
+2026-01-09 06:26:09 | WARNING  | ⚠️ Đang chờ update số lượng... (Locator.inner_text: Target page, context or browser has been closed)
+2026-01-09 06:31:39 | INFO     | 🔥 Đang khởi chạy đồng loạt 1 luồng...
+2026-01-09 06:31:39 | INFO     | 🖥️ Task 1: Kích thước 1920x1040 tại vị trí (0, 0)
+2026-01-09 06:31:40 | SUCCESS  | 🌐 Browser Instance 1 đã sẵn sàng (Proxy: Không)
+2026-01-09 06:31:40 | INFO     | 🧵 [Thread 1] --- BẮT ĐẦU TEST VISATK PAGE ---
+2026-01-09 06:31:40 | INFO     | 🚀 Mở trang lấy thẻ: https://www.visatk.com/vcc/
+2026-01-09 06:31:40 | INFO     | 🚀 Đang điều hướng tới: https://www.visatk.com/vcc/
+2026-01-09 06:31:43 | SUCCESS  | ✅ Tải trang thành công trong 3.38s | Status: 200
+2026-01-09 06:31:43 | DEBUG    | 🔍 Đang quét phần tử: #bin (Trạng thái: visible)
+2026-01-09 06:31:43 | DEBUG    | ✔️ Đã tìm thấy: #bin
+2026-01-09 06:31:43 | INFO     | ⌨️ Đang nhập dữ liệu vào #bin...
+2026-01-09 06:31:44 | SUCCESS  | ⌨️ Đã nhập xong: [ 41546444065 ] vào #bin
+2026-01-09 06:31:44 | DEBUG    | 🔍 Đang quét phần tử: #quantity (Trạng thái: visible)
+2026-01-09 06:31:44 | DEBUG    | ✔️ Đã tìm thấy: #quantity
+2026-01-09 06:31:44 | INFO     | ⌨️ Đang nhập dữ liệu vào #quantity...
+2026-01-09 06:31:44 | SUCCESS  | ⌨️ Đã nhập xong: [ 100 ] vào #quantity
+2026-01-09 06:31:44 | INFO     | 🖱️ Đang nhấn nút Submit...
+2026-01-09 06:31:44 | INFO     | ⏳ Đang đợi server trả kết quả thẻ...
+2026-01-09 06:31:44 | DEBUG    | 🔍 Đang quét phần tử: #result (Trạng thái: visible)
+2026-01-09 06:31:44 | DEBUG    | ✔️ Đã tìm thấy: #result
+2026-01-09 06:31:44 | INFO     | 📄 Đang trích xuất dữ liệu từ: #result
+2026-01-09 06:31:44 | SUCCESS  | ✅ Đã lấy thành công 2899 ký tự từ #result
+2026-01-09 06:31:44 | SUCCESS  | 🎉 Đã lấy được 100 thẻ!
+2026-01-09 06:31:44 | INFO     | 🔍 Chuyển sang trang Check Card: https://mock.payate.com/
+2026-01-09 06:31:44 | INFO     | 🚀 Đang điều hướng tới: https://mock.payate.com/
+2026-01-09 06:31:50 | SUCCESS  | ✅ Tải trang thành công trong 5.97s | Status: 200
+2026-01-09 06:31:50 | DEBUG    | 🔍 Đang quét phần tử: textarea[name="cc"] (Trạng thái: visible)
+2026-01-09 06:31:50 | DEBUG    | ✔️ Đã tìm thấy: textarea[name="cc"]
+2026-01-09 06:31:52 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): textarea[name="cc"]
+2026-01-09 06:31:52 | INFO     | 📋 Đang Paste dữ liệu vào textarea[name="cc"] (Độ dài: 2899 ký tự)
+2026-01-09 06:31:52 | SUCCESS  | ✅ Đã dán dữ liệu thành công vào textarea[name="cc"]
+2026-01-09 06:31:53 | DEBUG    | 🔍 Đang quét phần tử: button[name="valid"] (Trạng thái: visible)
+2026-01-09 06:31:53 | DEBUG    | ✔️ Đã tìm thấy: button[name="valid"]
+2026-01-09 06:31:55 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): button[name="valid"]
+2026-01-09 06:31:55 | INFO     | 🖱️ Đang click vào: button[name="valid"]
+2026-01-09 06:31:57 | SUCCESS  | ✔️ Đã click thành công: button[name="valid"]
+2026-01-09 06:31:57 | INFO     | ⚡ Đã bắt đầu tiến trình Check 100 thẻ...
+2026-01-09 06:34:29 | SUCCESS  | ✅ Đã hoàn tất quá trình Check!
+2026-01-09 06:34:29 | INFO     | 📥 Đang lấy danh sách thẻ Live...
+2026-01-09 06:34:29 | SUCCESS  | 💎 Tìm thấy 32 thẻ Live!
+2026-01-09 06:34:29 | INFO     | Danh sách Live:
+Live | 4154644406568064 | 03/2029 | [BIN: 415464] $2.76 Checked - Shinji
+Live | 4154644406571076 | 11/2028 | [BIN: 415464] $1.07 Checked - Shinji
+Live | 4154644406525700 | 09/2031 | [BIN: 415464] $2.38 Checked - Shinji
+Live | 4154644406571704 | 11/2030 | [BIN: 415464] $5.63 Checked - Shinji
+Live | 4154644406537416 | 03/2028 | [BIN: 415464] $3.47 Checked - Shinji
+Live | 4154644406531484 | 11/2028 | [BIN: 415464] $6.09 Checked - Shinji
+Live | 4154644406526260 | 06/2028 | [BIN: 415464] $0.30 Checked - Shinji
+Live | 4154644406546102 | 02/2030 | [BIN: 415464] $6.13 Checked - Shinji
+Live | 4154644406580028 | 05/2031 | [BIN: 415464] $7.27 Checked - Shinji
+Live | 4154644406507708 | 03/2031 | [BIN: 415464] $1.71 Checked - Shinji
+Live | 4154644406501644 | 04/2030 | [BIN: 415464] $7.35 Checked - Shinji
+Live | 4154644406545872 | 03/2030 | [BIN: 415464] $5.05 Checked - Shinji
+Live | 4154644406565334 | 02/2030 | [BIN: 415464] $7.35 Checked - Shinji
+Live | 4154644406571308 | 02/2028 | [BIN: 415464] $7.04 Checked - Shinji
+Live | 4154644406542614 | 04/2030 | [BIN: 415464] $1.28 Checked - Shinji
+Live | 4154644406523010 | 09/2031 | [BIN: 415464] $5.46 Checked - Shinji
+Live | 4154644406565060 | 12/2031 | [BIN: 415464] $3.97 Checked - Shinji
+Live | 4154644406577602 | 09/2028 | [BIN: 415464] $3.08 Checked - Shinji
+Live | 4154644406540600 | 11/2028 | [BIN: 415464] $6.14 Checked - Shinji
+Live | 4154644406566522 | 06/2028 | [BIN: 415464] $1.80 Checked - Shinji
+Live | 4154644406530742 | 10/2028 | [BIN: 415464] $4.21 Checked - Shinji
+Live | 4154644406563370 | 03/2029 | [BIN: 415464] $2.43 Checked - Shinji
+Live | 4154644406504010 | 07/2028 | [BIN: 415464] $6.21 Checked - Shinji
+Live | 4154644406546474 | 02/2031 | [BIN: 415464] $3.66 Checked - Shinji
+Live | 4154644406548660 | 07/2030 | [BIN: 415464] $2.11 Checked - Shinji
+Live | 4154644406561176 | 04/2028 | [BIN: 415464] $1.56 Checked - Shinji
+Live | 4154644406583410 | 01/2028 | [BIN: 415464] $7.16 Checked - Shinji
+Live | 4154644406507476 | 07/2030 | [BIN: 415464] $6.10 Checked - Shinji
+Live | 4154644406507666 | 07/2031 | [BIN: 415464] $2.45 Checked - Shinji
+Live | 4154644406535576 | 02/2028 | [BIN: 415464] $0.17 Checked - Shinji
+Live | 4154644406546540 | 02/2028 | [BIN: 415464] $5.72 Checked - Shinji
+Live | 4154644406574708 | 04/2029 | [BIN: 415464] $6.61 Checked - Shinji
+2026-01-09 06:34:59 | INFO     | 🏁 [Thread 1] Đóng trình duyệt sau 5s...
+2026-01-09 06:50:29 | INFO     | 🔥 Đang khởi chạy đồng loạt 1 luồng...
+2026-01-09 06:50:29 | INFO     | 🖥️ Task 1: Kích thước 1920x1040 tại vị trí (0, 0)
+2026-01-09 06:50:30 | SUCCESS  | 🌐 Browser Instance 1 đã sẵn sàng (Proxy: Không)
+2026-01-09 06:50:30 | INFO     | 🧵 [Thread 1] --- BẮT ĐẦU TEST VISATK PAGE ---
+2026-01-09 06:50:30 | INFO     | 🚀 Mở trang lấy thẻ: https://www.visatk.com/vcc/
+2026-01-09 06:50:30 | INFO     | 🚀 Đang điều hướng tới: https://www.visatk.com/vcc/
+2026-01-09 06:50:33 | SUCCESS  | ✅ Tải trang thành công trong 3.65s | Status: 200
+2026-01-09 06:50:33 | DEBUG    | 🔍 Đang quét phần tử: #bin (Trạng thái: visible)
+2026-01-09 06:50:34 | DEBUG    | ✔️ Đã tìm thấy: #bin
+2026-01-09 06:50:34 | INFO     | ⌨️ Đang nhập dữ liệu vào #bin...
+2026-01-09 06:50:34 | SUCCESS  | ⌨️ Đã nhập xong: [ 41546444065 ] vào #bin
+2026-01-09 06:50:34 | DEBUG    | 🔍 Đang quét phần tử: #quantity (Trạng thái: visible)
+2026-01-09 06:50:34 | DEBUG    | ✔️ Đã tìm thấy: #quantity
+2026-01-09 06:50:34 | INFO     | ⌨️ Đang nhập dữ liệu vào #quantity...
+2026-01-09 06:50:34 | SUCCESS  | ⌨️ Đã nhập xong: [ 100 ] vào #quantity
+2026-01-09 06:50:34 | INFO     | 🖱️ Đang nhấn nút Submit...
+2026-01-09 06:50:35 | INFO     | ⏳ Đang đợi server trả kết quả thẻ...
+2026-01-09 06:50:35 | DEBUG    | 🔍 Đang quét phần tử: #result (Trạng thái: visible)
+2026-01-09 06:50:35 | DEBUG    | ✔️ Đã tìm thấy: #result
+2026-01-09 06:50:35 | INFO     | 📄 Đang trích xuất dữ liệu từ: #result
+2026-01-09 06:50:35 | SUCCESS  | ✅ Đã lấy thành công 2899 ký tự từ #result
+2026-01-09 06:50:35 | SUCCESS  | 🎉 Đã lấy được 100 thẻ!
+2026-01-09 06:50:35 | ERROR    | 💥 [Thread 1] Lỗi không xác định: VisatkPage.check_card_workflow() missing 1 required positional argument: 'db_manager'
+2026-01-09 06:50:35 | INFO     | 🏁 [Thread 1] Đóng trình duyệt sau 5s...
+2026-01-09 06:53:45 | INFO     | 🔥 Đang khởi chạy đồng loạt 1 luồng...
+2026-01-09 06:53:45 | INFO     | 🖥️ Task 1: Kích thước 1920x1040 tại vị trí (0, 0)
+2026-01-09 06:53:46 | SUCCESS  | 🌐 Browser Instance 1 đã sẵn sàng (Proxy: Không)
+2026-01-09 06:53:46 | INFO     | 🧵 [Thread 1] --- BẮT ĐẦU TEST VISATK PAGE ---
+2026-01-09 06:53:46 | INFO     | 🚀 Mở trang lấy thẻ: https://www.visatk.com/vcc/
+2026-01-09 06:53:46 | INFO     | 🚀 Đang điều hướng tới: https://www.visatk.com/vcc/
+2026-01-09 06:53:50 | SUCCESS  | ✅ Tải trang thành công trong 3.65s | Status: 200
+2026-01-09 06:53:50 | DEBUG    | 🔍 Đang quét phần tử: #bin (Trạng thái: visible)
+2026-01-09 06:53:50 | DEBUG    | ✔️ Đã tìm thấy: #bin
+2026-01-09 06:53:50 | INFO     | ⌨️ Đang nhập dữ liệu vào #bin...
+2026-01-09 06:53:50 | SUCCESS  | ⌨️ Đã nhập xong: [ 41546444065 ] vào #bin
+2026-01-09 06:53:50 | DEBUG    | 🔍 Đang quét phần tử: #quantity (Trạng thái: visible)
+2026-01-09 06:53:50 | DEBUG    | ✔️ Đã tìm thấy: #quantity
+2026-01-09 06:53:50 | INFO     | ⌨️ Đang nhập dữ liệu vào #quantity...
+2026-01-09 06:53:51 | SUCCESS  | ⌨️ Đã nhập xong: [ 100 ] vào #quantity
+2026-01-09 06:53:51 | INFO     | 🖱️ Đang nhấn nút Submit...
+2026-01-09 06:53:51 | INFO     | ⏳ Đang đợi server trả kết quả thẻ...
+2026-01-09 06:53:51 | DEBUG    | 🔍 Đang quét phần tử: #result (Trạng thái: visible)
+2026-01-09 06:53:51 | DEBUG    | ✔️ Đã tìm thấy: #result
+2026-01-09 06:53:51 | INFO     | 📄 Đang trích xuất dữ liệu từ: #result
+2026-01-09 06:53:51 | SUCCESS  | ✅ Đã lấy thành công 2899 ký tự từ #result
+2026-01-09 06:53:51 | SUCCESS  | 🎉 Đã lấy được 100 thẻ!
+2026-01-09 06:53:51 | INFO     | 🔍 Chuyển sang trang Check Card: https://mock.payate.com/
+2026-01-09 06:53:51 | INFO     | 🚀 Đang điều hướng tới: https://mock.payate.com/
+2026-01-09 06:53:56 | SUCCESS  | ✅ Tải trang thành công trong 5.40s | Status: 200
+2026-01-09 06:53:56 | DEBUG    | 🔍 Đang quét phần tử: textarea[name="cc"] (Trạng thái: visible)
+2026-01-09 06:53:56 | DEBUG    | ✔️ Đã tìm thấy: textarea[name="cc"]
+2026-01-09 06:53:56 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): textarea[name="cc"]
+2026-01-09 06:53:56 | INFO     | 📋 Đang Paste dữ liệu vào textarea[name="cc"] (Độ dài: 2899 ký tự)
+2026-01-09 06:53:56 | SUCCESS  | ✅ Đã dán dữ liệu thành công vào textarea[name="cc"]
+2026-01-09 06:53:57 | DEBUG    | 🔍 Đang quét phần tử: button[name="valid"] (Trạng thái: visible)
+2026-01-09 06:53:57 | DEBUG    | ✔️ Đã tìm thấy: button[name="valid"]
+2026-01-09 06:53:57 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): button[name="valid"]
+2026-01-09 06:53:58 | INFO     | 🖱️ Đang click vào: button[name="valid"]
+2026-01-09 06:53:58 | SUCCESS  | ✔️ Đã click thành công: button[name="valid"]
+2026-01-09 06:53:58 | INFO     | ⚡ Đã bắt đầu tiến trình Check 100 thẻ...
+2026-01-09 06:54:44 | INFO     | 🔥 Đang khởi chạy đồng loạt 1 luồng...
+2026-01-09 06:54:44 | INFO     | 🖥️ Task 1: Kích thước 1920x1040 tại vị trí (0, 0)
+2026-01-09 06:54:44 | SUCCESS  | 🌐 Browser Instance 1 đã sẵn sàng (Proxy: Không)
+2026-01-09 06:54:44 | INFO     | 🧵 [Thread 1] --- BẮT ĐẦU TEST VISATK PAGE ---
+2026-01-09 06:54:44 | INFO     | 🚀 Mở trang lấy thẻ: https://www.visatk.com/vcc/
+2026-01-09 06:54:44 | INFO     | 🚀 Đang điều hướng tới: https://www.visatk.com/vcc/
+2026-01-09 06:54:47 | SUCCESS  | ✅ Tải trang thành công trong 3.05s | Status: 200
+2026-01-09 06:54:47 | DEBUG    | 🔍 Đang quét phần tử: #bin (Trạng thái: visible)
+2026-01-09 06:54:48 | DEBUG    | ✔️ Đã tìm thấy: #bin
+2026-01-09 06:54:48 | INFO     | ⌨️ Đang nhập dữ liệu vào #bin...
+2026-01-09 06:54:48 | SUCCESS  | ⌨️ Đã nhập xong: [ 41546444065 ] vào #bin
+2026-01-09 06:54:48 | DEBUG    | 🔍 Đang quét phần tử: #quantity (Trạng thái: visible)
+2026-01-09 06:54:48 | DEBUG    | ✔️ Đã tìm thấy: #quantity
+2026-01-09 06:54:48 | INFO     | ⌨️ Đang nhập dữ liệu vào #quantity...
+2026-01-09 06:54:48 | SUCCESS  | ⌨️ Đã nhập xong: [ 100 ] vào #quantity
+2026-01-09 06:54:48 | INFO     | 🖱️ Đang nhấn nút Submit...
+2026-01-09 06:54:49 | INFO     | ⏳ Đang đợi server trả kết quả thẻ...
+2026-01-09 06:54:49 | DEBUG    | 🔍 Đang quét phần tử: #result (Trạng thái: visible)
+2026-01-09 06:54:49 | DEBUG    | ✔️ Đã tìm thấy: #result
+2026-01-09 06:54:49 | INFO     | 📄 Đang trích xuất dữ liệu từ: #result
+2026-01-09 06:54:49 | SUCCESS  | ✅ Đã lấy thành công 2899 ký tự từ #result
+2026-01-09 06:54:49 | SUCCESS  | 🎉 Đã lấy được 100 thẻ!
+2026-01-09 06:54:49 | INFO     | 🔍 Chuyển sang trang Check Card: https://mock.payate.com/
+2026-01-09 06:54:49 | INFO     | 🚀 Đang điều hướng tới: https://mock.payate.com/
+2026-01-09 06:54:53 | SUCCESS  | ✅ Tải trang thành công trong 4.64s | Status: 200
+2026-01-09 06:54:53 | DEBUG    | 🔍 Đang quét phần tử: textarea[name="cc"] (Trạng thái: visible)
+2026-01-09 06:54:53 | DEBUG    | ✔️ Đã tìm thấy: textarea[name="cc"]
+2026-01-09 06:54:53 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): textarea[name="cc"]
+2026-01-09 06:54:53 | INFO     | 📋 Đang Paste dữ liệu vào textarea[name="cc"] (Độ dài: 2899 ký tự)
+2026-01-09 06:54:53 | SUCCESS  | ✅ Đã dán dữ liệu thành công vào textarea[name="cc"]
+2026-01-09 06:54:54 | DEBUG    | 🔍 Đang quét phần tử: button[name="valid"] (Trạng thái: visible)
+2026-01-09 06:54:54 | DEBUG    | ✔️ Đã tìm thấy: button[name="valid"]
+2026-01-09 06:54:54 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): button[name="valid"]
+2026-01-09 06:54:55 | INFO     | 🖱️ Đang click vào: button[name="valid"]
+2026-01-09 06:54:55 | SUCCESS  | ✔️ Đã click thành công: button[name="valid"]
+2026-01-09 06:54:55 | INFO     | ⚡ Đã bắt đầu tiến trình Check 100 thẻ...
+2026-01-09 06:57:27 | SUCCESS  | ✅ Đã hoàn tất quá trình Check!
+2026-01-09 06:57:27 | DEBUG    | 👀 Phần tử hiển thị: .panel-body.success
+2026-01-09 06:57:27 | DEBUG    | 👀 Phần tử hiển thị: .panel-body.danger
+2026-01-09 06:57:28 | DEBUG    | 👀 Phần tử hiển thị: .panel-body.warning
+2026-01-09 06:57:28 | SUCCESS  | 💾 Đã đồng bộ 100 thẻ vào Database.
+2026-01-09 07:05:30 | INFO     | 🔥 Đang khởi chạy đồng loạt 1 luồng...
+2026-01-09 07:05:30 | INFO     | 🖥️ Task 1: Kích thước 1920x1040 tại vị trí (0, 0)
+2026-01-09 07:05:30 | SUCCESS  | 🌐 Browser Instance 1 đã sẵn sàng (Proxy: Không)
+2026-01-09 07:05:31 | INFO     | 🧵 [Thread 1] --- BẮT ĐẦU TEST VISATK PAGE ---
+2026-01-09 07:05:31 | INFO     | 🚀 Mở trang lấy thẻ: https://www.visatk.com/vcc/
+2026-01-09 07:05:31 | INFO     | 🚀 Đang điều hướng tới: https://www.visatk.com/vcc/
+2026-01-09 07:05:34 | SUCCESS  | ✅ Tải trang thành công trong 3.40s | Status: 200
+2026-01-09 07:05:34 | DEBUG    | 🔍 Đang quét phần tử: #bin (Trạng thái: visible)
+2026-01-09 07:05:34 | DEBUG    | ✔️ Đã tìm thấy: #bin
+2026-01-09 07:05:34 | INFO     | ⌨️ Đang nhập dữ liệu vào #bin...
+2026-01-09 07:05:35 | SUCCESS  | ⌨️ Đã nhập xong: [ 41546444065 ] vào #bin
+2026-01-09 07:05:35 | DEBUG    | 🔍 Đang quét phần tử: #quantity (Trạng thái: visible)
+2026-01-09 07:05:35 | DEBUG    | ✔️ Đã tìm thấy: #quantity
+2026-01-09 07:05:35 | INFO     | ⌨️ Đang nhập dữ liệu vào #quantity...
+2026-01-09 07:05:35 | SUCCESS  | ⌨️ Đã nhập xong: [ 100 ] vào #quantity
+2026-01-09 07:05:35 | INFO     | 🖱️ Đang nhấn nút Submit...
+2026-01-09 07:05:35 | INFO     | ⏳ Đang đợi server trả kết quả thẻ...
+2026-01-09 07:05:35 | DEBUG    | 🔍 Đang quét phần tử: #result (Trạng thái: visible)
+2026-01-09 07:05:35 | DEBUG    | ✔️ Đã tìm thấy: #result
+2026-01-09 07:05:35 | INFO     | 📄 Đang trích xuất dữ liệu từ: #result
+2026-01-09 07:05:35 | SUCCESS  | ✅ Đã lấy thành công 2899 ký tự từ #result
+2026-01-09 07:05:35 | SUCCESS  | 🎉 Đã lấy được 100 thẻ!
+2026-01-09 07:05:35 | INFO     | 🔍 Chuyển sang trang Check Card: https://mock.payate.com/
+2026-01-09 07:05:35 | INFO     | 🚀 Đang điều hướng tới: https://mock.payate.com/
+2026-01-09 07:05:41 | SUCCESS  | ✅ Tải trang thành công trong 5.56s | Status: 200
+2026-01-09 07:05:41 | DEBUG    | 🔍 Đang quét phần tử: textarea[name="cc"] (Trạng thái: visible)
+2026-01-09 07:05:41 | DEBUG    | ✔️ Đã tìm thấy: textarea[name="cc"]
+2026-01-09 07:05:41 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): textarea[name="cc"]
+2026-01-09 07:05:41 | INFO     | 📋 Đang Paste dữ liệu vào textarea[name="cc"] (Độ dài: 2899 ký tự)
+2026-01-09 07:05:41 | SUCCESS  | ✅ Đã dán dữ liệu thành công vào textarea[name="cc"]
+2026-01-09 07:05:42 | DEBUG    | 🔍 Đang quét phần tử: button[name="valid"] (Trạng thái: visible)
+2026-01-09 07:05:42 | DEBUG    | ✔️ Đã tìm thấy: button[name="valid"]
+2026-01-09 07:05:42 | DEBUG    | 📜 Đã cuộn đến phần tử (Playwright): button[name="valid"]
+2026-01-09 07:05:42 | INFO     | 🖱️ Đang click vào: button[name="valid"]
+2026-01-09 07:05:42 | SUCCESS  | ✔️ Đã click thành công: button[name="valid"]
+2026-01-09 07:05:43 | INFO     | ⚡ Đã bắt đầu tiến trình Check 100 thẻ...
+2026-01-09 07:08:15 | SUCCESS  | ✅ Đã hoàn tất quá trình Check!
+2026-01-09 07:08:15 | DEBUG    | 👀 Phần tử hiển thị: .panel-body.success
+2026-01-09 07:08:15 | SUCCESS  | 💾 Đã lọc và lưu thành công 43 thẻ LIVE vào Database.
